@@ -96,3 +96,30 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+
+# Pacto UI (Next.js + Tailwind)
+
+## Setup
+
+1. Copia variables de entorno:
+   ```bash
+   cp .env.example .env.local
+   ```
+2. Instala dependencias:
+   ```bash
+   npm install
+   ```
+3. Levanta frontend:
+   ```bash
+   npm run dev
+   ```
+
+## Flujo auth implementado
+
+- `/registro`: crea usuario consumiendo `POST /auth/register`.
+- `/login`: autentica usuario en `POST /auth/login` y guarda `access_token` en `localStorage`.
+
+## Requisitos backend
+
+- API NestJS corriendo en `http://localhost:5433`.
+- CORS habilitado en backend para origen del frontend.
